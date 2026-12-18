@@ -7,3 +7,6 @@ venv/
 __pycache__/
 .ipynb_checkpoints/
 *.pyc
+# Generated at run time (rebuilt by the notebook)
+chroma_db/
+logs/server.log

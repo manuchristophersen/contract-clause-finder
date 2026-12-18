@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "contract-clause-finder": {
+      "type": "http",
+      "url": "http://127.0.0.1:8000/mcp",
+      "description": "AI Contract Clause Finder MCP server (tools, resources and prompts)"
+    }
+  }
+}
