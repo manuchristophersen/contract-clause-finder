@@ -1,0 +1,9 @@
+# Secrets
+.env
+# Environments
+.venv/
+venv/
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
