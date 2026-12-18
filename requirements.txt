@@ -1,0 +1,26 @@
+# Notebook
+jupyter>=1.1
+ipykernel>=6.29
+# LLM, embeddings and vector store
+openai>=1.99
+chromadb>=1.0
+sentence-transformers>=3.0
+# Document processing
+pypdf>=5.0
+python-docx>=1.1
+numpy>=1.26
+# API and Model Context Protocol server
+fastapi>=0.115
+fastmcp>=2.12
+uvicorn>=0.30
+pydantic>=2.8
+# Data and HTTP
+pandas>=2.2
+requests>=2.32
+# Configuration (.env) and sample-contract generation
+python-dotenv>=1.0
+reportlab>=4.2
+
+# Versions used for the reference run (Python 3.13):
+# openai 3.74.0, chromadb 1.5.9, sentence-transformers 6.3.0, torch 2.16.0, fastapi 0.168.3,
+# fastmcp 4.2.10, uvicorn 0.58.0, pydantic 2.14.4, pypdf 7.4.1, python-docx 1.2.0, pandas 3.1.2
