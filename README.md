@@ -99,6 +99,8 @@ AZURE_OPENAI_API_VERSION=2025-04-01-preview
 AZURE_OPENAI_DEPLOYMENT=gpt-5-mini
 ```
 
+If your lab gives you an Azure API Management gateway URL (`https://<gateway>.azure-api.net/<api-name>/deployments/<deployment>/chat/completions?api-version=...`), set `AZURE_OPENAI_ENDPOINT` to the part before `/deployments/` and copy the `api-version` value into `AZURE_OPENAI_API_VERSION`. The notebook detects the gateway automatically.
+
 `.env` is ignored by Git. The notebook never prints the endpoint or key, so screenshots stay free of secrets.
 
 ## Running the notebook
