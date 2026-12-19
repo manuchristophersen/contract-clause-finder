@@ -46,3 +46,19 @@ for name, url in candidates.items():
         print(f"\n[{name}] {url}\n  -> HTTP {r.status_code}: {snippet}")
     except requests.RequestException as exc:
         print(f"\n[{name}] {url}\n  -> connection error: {exc}")
+
+# The same request through the OpenAI SDK, exactly as the notebook builds it.
+import httpx  # noqa: E402
+from openai import AzureOpenAI  # noqa: E402
+
+http_client = httpx.Client(event_hooks={"request": [lambda req: print("  SDK URL:", str(req.url))]}, timeout=60)
+sdk = AzureOpenAI(base_url=f"{base}/deployments/{deployment}", api_key=key, api_version=version,
+                  default_headers={"Ocp-Apim-Subscription-Key": key}, http_client=http_client, max_retries=0)
+for label, extra in {"SDK without reasoning_effort": {}, "SDK with reasoning_effort=low": {"reasoning_effort": "low"}}.items():
+    print(f"\n[{label}]")
+    try:
+        resp = sdk.chat.completions.create(model=deployment, messages=[{"role": "user", "content": "Reply with: ok"}],
+                                           max_completion_tokens=200, **extra)
+        print("  -> OK:", repr(resp.choices[0].message.content))
+    except Exception as exc:  # noqa: BLE001
+        print("  -> ERROR:", type(exc).__name__, str(exc)[:200].replace(key, "***"))
