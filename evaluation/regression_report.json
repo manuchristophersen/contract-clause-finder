@@ -1,0 +1,126 @@
+{
+  "generated_at": "2026-12-20T16:07:36.112584+00:00",
+  "metrics": {
+    "tests": 16,
+    "passed": 16,
+    "pass_rate": 1.0
+  },
+  "results": [
+    {
+      "test": "Knowledge base has 4 documents",
+      "expected": 4,
+      "actual": 4,
+      "passed": true
+    },
+    {
+      "test": "Chunks stored equals chunks created",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Clause normalization: 'IP'",
+      "expected": "intellectual_property",
+      "actual": "intellectual_property",
+      "passed": true
+    },
+    {
+      "test": "Clause normalization: 'auto-renewal'",
+      "expected": "renewal",
+      "actual": "renewal",
+      "passed": true
+    },
+    {
+      "test": "Clause normalization: unknown -> None",
+      "expected": null,
+      "actual": null,
+      "passed": true
+    },
+    {
+      "test": "Retrieval: arbitration -> MSA",
+      "expected": "Master_Services_Agreement_Northwind_Brightline.pdf",
+      "actual": "Master_Services_Agreement_Northwind_Brightline.pdf",
+      "passed": true
+    },
+    {
+      "test": "Retrieval: return or destroy proprietary information -> NDA",
+      "expected": "Mutual_NDA_Helix_Orbital.docx",
+      "actual": "Mutual_NDA_Helix_Orbital.docx",
+      "passed": true
+    },
+    {
+      "test": "Missing clauses (NDA)",
+      "expected": [
+        "indemnification",
+        "liability",
+        "payment",
+        "renewal"
+      ],
+      "actual": [
+        "indemnification",
+        "liability",
+        "payment",
+        "renewal"
+      ],
+      "passed": true
+    },
+    {
+      "test": "Missing clauses (software license)",
+      "expected": [
+        "dispute_resolution"
+      ],
+      "actual": [
+        "dispute_resolution"
+      ],
+      "passed": true
+    },
+    {
+      "test": "Missing clauses (consulting)",
+      "expected": [
+        "indemnification",
+        "renewal"
+      ],
+      "actual": [
+        "indemnification",
+        "renewal"
+      ],
+      "passed": true
+    },
+    {
+      "test": "Missing clauses (MSA) none",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "test": "Risk screen flags uncapped liability (SLA)",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Unsupported question is declined",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Injection blocked by input guardrail",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "test": "Benign query allowed by input guardrail",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "API /health returns 200",
+      "expected": 200,
+      "actual": 200,
+      "passed": true
+    }
+  ]
+}

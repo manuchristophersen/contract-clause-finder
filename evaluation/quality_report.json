@@ -1,0 +1,319 @@
+{
+  "generated_at": "2026-12-20T16:07:36.112584+00:00",
+  "retrieval": {
+    "metrics": {
+      "test_cases": 12,
+      "hit_rate@1": 0.833,
+      "hit_rate@3": 1.0,
+      "page_hit_rate@3": 1.0,
+      "mrr": 0.903,
+      "precision@3": 0.667
+    },
+    "results": [
+      {
+        "query": "interest charged on overdue invoices of the analytics provider",
+        "expected": "Master_Services_Agreement_Northwind_Brightline.pdf",
+        "top1": "Master_Services_Agreement_Northwind_Brightline.pdf",
+        "rank": 1,
+        "hit@1": true,
+        "hit@3": true,
+        "page_hit@3": true,
+        "rr": 1.0,
+        "precision@3": 0.6666666667,
+        "latency_ms": 17.4
+      },
+      {
+        "query": "arbitration seat and rules for disputes",
+        "expected": "Master_Services_Agreement_Northwind_Brightline.pdf",
+        "top1": "Master_Services_Agreement_Northwind_Brightline.pdf",
+        "rank": 1,
+        "hit@1": true,
+        "hit@3": true,
+        "page_hit@3": true,
+        "rr": 1.0,
+        "precision@3": 0.6666666667,
+        "latency_ms": 14.8
+      },
+      {
+        "query": "deliverables vest in the client after full payment",
+        "expected": "Master_Services_Agreement_Northwind_Brightline.pdf",
+        "top1": "Master_Services_Agreement_Northwind_Brightline.pdf",
+        "rank": 1,
+        "hit@1": true,
+        "hit@3": true,
+        "page_hit@3": true,
+        "rr": 1.0,
+        "precision@3": 0.6666666667,
+        "latency_ms": 15.9
+      },
+      {
+        "query": "information exclusions from proprietary information definition",
+        "expected": "Mutual_NDA_Helix_Orbital.docx",
+        "top1": "Mutual_NDA_Helix_Orbital.docx",
+        "rank": 1,
+        "hit@1": true,
+        "hit@3": true,
+        "page_hit@3": true,
+        "rr": 1.0,
+        "precision@3": 1.0,
+        "latency_ms": 14.0
+      },
+      {
+        "query": "courts of New York County exclusive jurisdiction",
+        "expected": "Mutual_NDA_Helix_Orbital.docx",
+        "top1": "Mutual_NDA_Helix_Orbital.docx",
+        "rank": 1,
+        "hit@1": true,
+        "hit@3": true,
+        "page_hit@3": true,
+        "rr": 1.0,
+        "precision@3": 0.3333333333,
+        "latency_ms": 13.6
+      },
+      {
+        "query": "reverse engineer prototypes or samples",
+        "expected": "Mutual_NDA_Helix_Orbital.docx",
+        "top1": "Consulting_Agreement_Atlas_Verdant.docx",
+        "rank": 2,
+        "hit@1": false,
+        "hit@3": true,
+        "page_hit@3": true,
+        "rr": 0.5,
+        "precision@3": 0.6666666667,
+        "latency_ms": 14.2
+      },
+      {
+        "query": "annual license fee in Canadian dollars",
+        "expected": "Software_License_Agreement_Quantia_Meridian.pdf",
+        "top1": "Software_License_Agreement_Quantia_Meridian.pdf",
+        "rank": 1,
+        "hit@1": true,
+        "hit@3": true,
+        "page_hit@3": true,
+        "rr": 1.0,
+        "precision@3": 0.6666666667,
+        "latency_ms": 14.4
+      },
+      {
+        "query": "licensee indemnifies the licensor for its use of the software",
+        "expected": "Software_License_Agreement_Quantia_Meridian.pdf",
+        "top1": "Software_License_Agreement_Quantia_Meridian.pdf",
+        "rank": 1,
+        "hit@1": true,
+        "hit@3": true,
+        "page_hit@3": true,
+        "rr": 1.0,
+        "precision@3": 1.0,
+        "latency_ms": 16.9
+      },
+      {
+        "query": "feedback and suggestions assigned to the licensor",
+        "expected": "Software_License_Agreement_Quantia_Meridian.pdf",
+        "top1": "Software_License_Agreement_Quantia_Meridian.pdf",
+        "rank": 1,
+        "hit@1": true,
+        "hit@3": true,
+        "page_hit@3": true,
+        "rr": 1.0,
+        "precision@3": 1.0,
+        "latency_ms": 14.8
+      },
+      {
+        "query": "hourly rate and quarterly cap for advisory services",
+        "expected": "Consulting_Agreement_Atlas_Verdant.docx",
+        "top1": "Master_Services_Agreement_Northwind_Brightline.pdf",
+        "rank": 3,
+        "hit@1": false,
+        "hit@3": true,
+        "page_hit@3": true,
+        "rr": 0.3333333333,
+        "precision@3": 0.3333333333,
+        "latency_ms": 13.8
+      },
+      {
+        "query": "works made for hire and assignment of inventions",
+        "expected": "Consulting_Agreement_Atlas_Verdant.docx",
+        "top1": "Consulting_Agreement_Atlas_Verdant.docx",
+        "rank": 1,
+        "hit@1": true,
+        "hit@3": true,
+        "page_hit@3": true,
+        "rr": 1.0,
+        "precision@3": 0.6666666667,
+        "latency_ms": 13.7
+      },
+      {
+        "query": "mediation in Houston before litigation",
+        "expected": "Consulting_Agreement_Atlas_Verdant.docx",
+        "top1": "Consulting_Agreement_Atlas_Verdant.docx",
+        "rank": 1,
+        "hit@1": true,
+        "hit@3": true,
+        "page_hit@3": true,
+        "rr": 1.0,
+        "precision@3": 0.3333333333,
+        "latency_ms": 13.8
+      }
+    ]
+  },
+  "groundedness": {
+    "metrics": {
+      "questions": 5,
+      "answered": 4,
+      "avg_lexical_score": 0.744,
+      "avg_judge_score_1to5": 4.0,
+      "avg_judge_normalized": 0.8,
+      "answers_with_citations": 4
+    },
+    "results": [
+      {
+        "question": "What late payment interest applies under the Master Services Agreement?",
+        "declined": false,
+        "citations": 1,
+        "lexical_score": 1.0,
+        "judge_score_1to5": 5,
+        "judge_normalized": 1.0,
+        "unsupported_claims": [],
+        "judge_reason": "The statement exactly matches the clause in the provided Master Services Agreement which specifies 1.5% per month interest on outstanding late payments until paid in full."
+      },
+      {
+        "question": "What must the recipient do with proprietary information when the NDA ends?",
+        "declined": true,
+        "citations": 0,
+        "lexical_score": 0.0,
+        "judge_score_1to5": 0,
+        "judge_normalized": 0.0,
+        "unsupported_claims": [],
+        "judge_reason": "declined"
+      },
+      {
+        "question": "How can Meridian avoid the automatic renewal of the software license?",
+        "declined": false,
+        "citations": 1,
+        "lexical_score": 0.844,
+        "judge_score_1to5": 5,
+        "judge_normalized": 1.0,
+        "unsupported_claims": [],
+        "judge_reason": "Both statements directly restate the Agreement: Section 3 requires at least 90 days' advance notice to avoid automatic renewal, and p.3 confirms termination only at the end of a term by giving that non-renewal notice."
+      },
+      {
+        "question": "What is the liability cap for the consultant?",
+        "declined": false,
+        "citations": 1,
+        "lexical_score": 1.0,
+        "judge_score_1to5": 5,
+        "judge_normalized": 1.0,
+        "unsupported_claims": [],
+        "judge_reason": "The claim exactly matches the Limitation of Liability clause in the provided Consulting_Agreement_Atlas_Verdant (p.3), which states the Consultant's aggregate liability is limited to the total compensation paid under the Agreement."
+      },
+      {
+        "question": "Who controls the defence of an indemnified claim under the Master Services Agreement?",
+        "declined": false,
+        "citations": 1,
+        "lexical_score": 0.875,
+        "judge_score_1to5": 5,
+        "judge_normalized": 1.0,
+        "unsupported_claims": [],
+        "judge_reason": "The answer's single claim is directly supported by the clause stating the indemnified Party must allow the indemnifying Party sole control of the defence (Master_Services_Agreement_Northwind_Brightline.pdf, p.2)."
+      }
+    ]
+  },
+  "tool_selection": {
+    "metrics": {
+      "queries": 8,
+      "exact_accuracy": 0.875,
+      "acceptable_accuracy": 0.875
+    },
+    "results": [
+      {
+        "query": "Which contract documents are available?",
+        "expected": "list_contract_documents",
+        "selected_first": "list_contract_documents",
+        "all_tools": [
+          "list_contract_documents"
+        ],
+        "exact_match": true,
+        "acceptable": true
+      },
+      {
+        "query": "Find the indemnification clause in the software license.",
+        "expected": "find_clause_by_type",
+        "selected_first": "find_clause_by_type",
+        "all_tools": [
+          "find_clause_by_type"
+        ],
+        "exact_match": true,
+        "acceptable": true
+      },
+      {
+        "query": "Compare the renewal terms across all the contracts.",
+        "expected": "compare_clause_across_contracts",
+        "selected_first": "compare_clause_across_contracts",
+        "all_tools": [
+          "compare_clause_across_contracts"
+        ],
+        "exact_match": true,
+        "acceptable": true
+      },
+      {
+        "query": "Summarize the consulting agreement.",
+        "expected": "summarize_contract",
+        "selected_first": "list_contract_documents",
+        "all_tools": [
+          "list_contract_documents",
+          "summarize_contract"
+        ],
+        "exact_match": false,
+        "acceptable": false
+      },
+      {
+        "query": "Does any contract allow the supplier to suspend services for late payment?",
+        "expected": "search_contract_clauses",
+        "selected_first": "search_contract_clauses",
+        "all_tools": [
+          "search_contract_clauses"
+        ],
+        "exact_match": true,
+        "acceptable": true
+      },
+      {
+        "query": "Show me the dispute resolution clause of the NDA.",
+        "expected": "find_clause_by_type",
+        "selected_first": "find_clause_by_type",
+        "all_tools": [
+          "find_clause_by_type"
+        ],
+        "exact_match": true,
+        "acceptable": true
+      },
+      {
+        "query": "How do the liability caps differ between the contracts?",
+        "expected": "compare_clause_across_contracts",
+        "selected_first": "compare_clause_across_contracts",
+        "all_tools": [
+          "compare_clause_across_contracts"
+        ],
+        "exact_match": true,
+        "acceptable": true
+      },
+      {
+        "query": "What hourly rate does Atlas Advisory charge?",
+        "expected": "search_contract_clauses",
+        "selected_first": "search_contract_clauses",
+        "all_tools": [
+          "search_contract_clauses"
+        ],
+        "exact_match": true,
+        "acceptable": true
+      }
+    ]
+  },
+  "performance": {
+    "avg_retrieval_ms": 11.5,
+    "p95_retrieval_ms": 12.3,
+    "avg_grounded_answer_s": 6.08,
+    "avg_agent_response_s": 31.59,
+    "avg_mcp_tool_call_ms": 18.4,
+    "avg_guarded_query_s": 14.25
+  }
+}
