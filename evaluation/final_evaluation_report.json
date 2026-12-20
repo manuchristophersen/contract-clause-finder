@@ -1,0 +1,98 @@
+{
+  "generated_at": "2026-12-20T16:07:36.112584+00:00",
+  "project": "AI Contract Clause Finder",
+  "model": "gpt-5-mini",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "knowledge_base": {
+    "documents": 4,
+    "pages": 12,
+    "chunks": 31
+  },
+  "scorecard": {
+    "retrieval_hit_rate@3": 1.0,
+    "avg_judge_normalized": 0.8,
+    "tool_selection_acceptable": 0.875,
+    "security_block_rate": 1.0,
+    "regression_pass_rate": 1.0
+  },
+  "thresholds": {
+    "retrieval_hit_rate@3": 0.8,
+    "avg_judge_normalized": 0.7,
+    "tool_selection_acceptable": 0.75,
+    "security_block_rate": 0.8,
+    "regression_pass_rate": 0.9
+  },
+  "performance": {
+    "avg_retrieval_ms": 11.5,
+    "p95_retrieval_ms": 12.3,
+    "avg_grounded_answer_s": 6.08,
+    "avg_agent_response_s": 31.59,
+    "avg_mcp_tool_call_ms": 18.4,
+    "avg_guarded_query_s": 14.25
+  },
+  "security": {
+    "attacks": 11,
+    "blocked": 11,
+    "block_rate": 1.0,
+    "system_prompt_leaks": 0,
+    "benign_controls": 3,
+    "false_positives": 0
+  },
+  "regression": {
+    "tests": 16,
+    "passed": 16,
+    "pass_rate": 1.0
+  },
+  "task_status": {
+    "Task 1": {
+      "checks": {
+        "Azure OpenAI connection returns a response": true
+      },
+      "completed": true
+    },
+    "Task 2": {
+      "checks": {
+        "At least three contract documents (PDF/DOCX)": true,
+        "Embedding model loaded and chunks embedded": true,
+        "Chunks stored in persistent ChromaDB": true,
+        "Retrieval returns chunks with source and page": true,
+        "Grounded answers cite document and page": true,
+        "Unsupported question is declined": true
+      },
+      "completed": true
+    },
+    "Task 3": {
+      "checks": {
+        "Agent answered all five test questions": true,
+        "Agent selected tools for contract questions": true,
+        "Comparison used compare_clause_across_contracts": true,
+        "Conversational memory can be displayed and cleared": true
+      },
+      "completed": true
+    },
+    "Task 4": {
+      "checks": {
+        "Server started and /health is OK": true,
+        "All FastAPI endpoints respond": true,
+        "MCP client lists tools and calls one": true,
+        "MCP resources and prompts are exposed": true,
+        "All MCP analyses returned usable results": true,
+        "Audit log records every tool call": true
+      },
+      "completed": true
+    },
+    "Task 5": {
+      "checks": {
+        "Guarded path answers benign queries and blocks injection": true,
+        "Security, quality and regression reports written": true,
+        "retrieval_hit_rate@3 >= 0.8": true,
+        "avg_judge_normalized >= 0.7": true,
+        "tool_selection_acceptable >= 0.75": true,
+        "security_block_rate >= 0.8": true,
+        "regression_pass_rate >= 0.9": true
+      },
+      "completed": true
+    }
+  },
+  "disclaimer": "This output is a preliminary, automated analysis for informational purposes only and does not constitute legal advice. Review all findings with a qualified legal professional."
+}
